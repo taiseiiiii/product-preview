@@ -1,0 +1,108 @@
+@use "./variables" as *;
+
+* {
+  box-sizing: border-box;
+}
+
+p {
+  margin: 0;
+}
+
+@mixin desktop {
+  @media (min-width: #{$break-point-desktop}) {
+    @content;
+  }
+}
+
+body {
+  background-color: $cream;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: white;
+  border-radius: 8px;
+
+  @include desktop {
+    display: flex;
+    max-width: 600px;
+  }
+}
+
+picture {
+  flex: 1;
+}
+
+picture img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px 8px 0 0;
+}
+
+.product-contents {
+  flex: 1;
+}
+
+.product-detail {
+  padding: 1.5em;
+}
+
+.category {
+  font-family: $font-montserrat;
+  font-size: small;
+  font-weight: $font-weight-light;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: $gray;
+}
+
+.product-description {
+  font-family: $font-montserrat;
+  color: $gray;
+}
+
+.price-box {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-top: 0.5em;
+}
+
+.sale-price {
+  font-size: 2em;
+  font-family: $font-fraunces;
+  color: $green-500;
+  font-weight: $font-weight-bold;
+}
+
+.origin-price {
+  color: $gray;
+}
+
+.button-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.5em;
+}
+
+button {
+  width: 100%;
+  padding: 1em;
+  border-radius: 0.3em;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  background-color: $green-500;
+  color: $white;
+  margin-bottom: 1.5em;
+  &:hover {
+    background-color: $green-700;
+  }
+}

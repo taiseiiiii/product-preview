@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+p {
+  margin: 0;
+}
+
+body {
+  background-color: hsl(30, 38%, 92%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: white;
+  border-radius: 8px;
+}
+@media (min-width: 1440px) {
+  .card {
+    display: flex;
+    max-width: 600px;
+  }
+}
+
+picture {
+  flex: 1;
+}
+
+picture img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px 8px 0 0;
+}
+
+.product-contents {
+  flex: 1;
+}
+
+.product-detail {
+  padding: 1.5em;
+}
+
+.category {
+  font-family: "Montserrat", sans-serif;
+  font-size: small;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: hsl(228, 12%, 48%);
+}
+
+.product-description {
+  font-family: "Montserrat", sans-serif;
+  color: hsl(228, 12%, 48%);
+}
+
+.price-box {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-top: 0.5em;
+}
+
+.sale-price {
+  font-size: 2em;
+  font-family: "Fraunces", serif;
+  color: hsl(158, 36%, 37%);
+  font-weight: 700;
+}
+
+.origin-price {
+  color: hsl(228, 12%, 48%);
+}
+
+.button-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.5em;
+}
+
+button {
+  width: 100%;
+  padding: 1em;
+  border-radius: 0.3em;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  background-color: hsl(158, 36%, 37%);
+  color: hsl(0, 0%, 100%);
+  margin-bottom: 1.5em;
+}
+button:hover {
+  background-color: hsl(158, 42%, 18%);
+}
+
+/*# sourceMappingURL=styles.css.map */
